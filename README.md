@@ -1,1 +1,1 @@
-# cnn_paractice-notes
+# cnn_paractice_and_notes
